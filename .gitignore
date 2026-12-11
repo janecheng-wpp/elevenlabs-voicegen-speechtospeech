@@ -1,0 +1,5 @@
+.DS_Store
+venv/
+.env
+assets/*
+!assets/speech.mp3
